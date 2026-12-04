@@ -16,3 +16,15 @@
  * Limits: The string length ranges from 1 to 100, and every character is
  * a lowercase English letter.
  */
+
+class Solution {
+    public int firstMatchingIndex(String s) {
+        int n = s.length();
+        for (int i = 0; i <= (n - 1) / 2; ++i) {
+            if (s.charAt(i) == s.charAt(n - i - 1)) {
+                return i;
+            }
+        }
+        return -1;
+    }
+}
